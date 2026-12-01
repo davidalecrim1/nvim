@@ -15,6 +15,7 @@ return {
     },
     opts = {
       preview = {
+        enable = false,
         -- Rendered while reading and navigating; raw only while inserting.
         hybrid_modes = { "i" },
       },
